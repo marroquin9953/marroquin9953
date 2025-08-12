@@ -78,6 +78,23 @@
   </a>
 </p>
 
+### 📊 &nbsp;GitHub Activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=marroquin9953&bg_color=050F2C&color=ffffff&line=00d4aa&point=ffffff&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+</div>
+
+### 🏢 &nbsp;Organizations
+
+<div align="center">
+  <a href="https://github.com/IEEE">
+    <img src="https://brand-experience.ieee.org/wp-content/uploads/2017/07/ieee_apple_favicon_57x57.png" width="50" alt="IEEE" title="IEEE"/>
+  </a>
+  <a href="https://github.com/No-Country">
+    <img src="https://avatars.githubusercontent.com/u/93623817?s=200&v=4" width="50" alt="IEEE" title="No-Country"/>
+  </a>
+</div>
+
 ### 🤝 &nbsp;Connect with Me
 
 <p align="center">
