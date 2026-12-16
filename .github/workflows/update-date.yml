@@ -1,0 +1,27 @@
+name: Update "Last edited" date
+
+on:
+  push:
+    branches: [main, master]
+    paths: ["README.md", "assets/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  date:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write date
+        run: |
+          TODAY=$(TZ=America/El_Salvador LC_ALL=C date '+%B %d, %Y')
+          sed -i "s|<!--DATE-->.*<!--/DATE-->|<!--DATE-->$TODAY<!--/DATE-->|" README.md
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "docs: update last edited date"
+          git push

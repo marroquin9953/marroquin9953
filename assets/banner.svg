@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" role="img" aria-label="Isidro Marroquin, IT professional and IEEE Member, San Salvador">
+<style>
+text{font-family:'Segoe UI',Helvetica,Arial,sans-serif;fill:#fff}
+.w{stroke:#4f7fc4;stroke-width:2;fill:none}
+.f{stroke:#7ee0ff;stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:6 194;animation:f 3s linear infinite}
+.n{fill:#12315f;stroke:#7ee0ff;stroke-width:1.5}
+.t{font-size:14px;text-anchor:middle}
+@keyframes f{from{stroke-dashoffset:200}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.f{animation:none;opacity:0}}
+</style>
+<rect width="900" height="260" rx="16" fill="#0a1f44"/>
+<text x="48" y="100" font-size="44" font-weight="700">Isidro Marroquin</text>
+<text x="48" y="140" font-size="19" style="fill:#7ee0ff">IT professional &amp; IEEE Member</text>
+<text x="48" y="174" font-size="16" style="fill:#b8c9e6">AI, systems design and cloud architecture</text>
+<text x="48" y="212" font-size="14" style="fill:#b8c9e6">San Salvador, El Salvador</text>
+<path class="w" d="M615 130H665V65H735M665 130H735M665 130V195H735"/>
+<path class="f" pathLength="200" d="M615 130H665V65H735"/>
+<path class="f" pathLength="200" d="M615 130H735" style="animation-delay:-1s"/>
+<path class="f" pathLength="200" d="M615 130H665V195H735" style="animation-delay:-2s"/>
+<g class="n"><rect x="525" y="108" width="90" height="44" rx="8"/><rect x="735" y="43" width="110" height="44" rx="8"/><rect x="735" y="108" width="110" height="44" rx="8"/><rect x="735" y="173" width="110" height="44" rx="8"/></g>
+<g class="t"><text x="570" y="135">Ideas</text><text x="790" y="70">AI</text><text x="790" y="135">Web</text><text x="790" y="200">Cloud</text></g>
+</svg>
